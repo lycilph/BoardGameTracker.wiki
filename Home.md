@@ -13,10 +13,10 @@
 * https://microsoftlearning.github.io/dp-420-cosmos-db-dev/instructions/17-denormalize.html#complete-the-code-to-implement-transactional-batch
 * https://medium.com/@thomasweiss_io/denormalizing-your-data-with-azure-functions-and-cosmos-dbs-change-feed-c4a8687cda88
 
-## General razor info:
+## General razor info
 * https://www.learnrazorpages.com/
 
-## General blazor info:
+## General blazor info
 * https://blazor-university.com/overview/
 
 ## UI stuff
@@ -33,14 +33,14 @@
 ## ASP.net Info:
 * http://www.binaryintellect.net/articles/55355722-96b6-4bbc-a110-999e5e61235e.aspx (Use MVC, Razor Pages, Blazor, API Controllers, And Minimal APIs In A Single ASP.NET Core Application)
 * https://learn.microsoft.com/en-us/dotnet/api/system.data.entity.dbset-1?view=entity-framework-6.2.0 (Hot to use DbSet)
-* Identity:
+* ### Identity
     * **https://code-maze.com/blazor-webassembly-series/**
     * https://github.com/mguinness/IdentityManagerUI
     * https://codewithmukesh.com/blog/user-management-in-aspnet-core-mvc/
-* IOptions pattern:
+* ### IOptions pattern
     * https://thecodeblogger.com/2021/04/21/options-pattern-in-net-ioptions-ioptionssnapshot-ioptionsmonitor/
     * https://weblog.west-wind.com/posts/2016/may/23/strongly-typed-configuration-settings-in-aspnet-core
-* Automapper
+* ### Automapper
     * https://docs.automapper.org/en/stable/Getting-started.html
     * https://stackoverflow.com/questions/71216149/how-to-setup-automapper-in-asp-net-core-6
     * https://docs.automapper.org/en/stable/Configuration.html#profile-instances (configuring profile scanning)
