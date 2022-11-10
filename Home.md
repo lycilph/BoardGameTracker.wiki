@@ -1,25 +1,25 @@
-Welcome to the BoardGameTrackerApp wiki!
+# Welcome to the BoardGameTrackerApp wiki!
 
 [Development](https://github.com/lycilph/BoardGameTracker/wiki/Development)
 
-General Architecture stuff
+## General Architecture stuff
 * https://github.com/jasontaylordev/CleanArchitecture and **https://github.com/jasontaylordev/RapidBlazor**
 * https://github.com/ardalis/CleanArchitecture
 * https://github.com/neozhu/CleanArchitectureWithBlazorServer
 * https://github.com/ShawnShiSS/clean-architecture-azure-cosmos-db
 
-Document DB modelling stuff
+## Document DB modelling stuff
 * https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/how-to-model-partition-example
 * https://microsoftlearning.github.io/dp-420-cosmos-db-dev/instructions/17-denormalize.html#complete-the-code-to-implement-transactional-batch
 * https://medium.com/@thomasweiss_io/denormalizing-your-data-with-azure-functions-and-cosmos-dbs-change-feed-c4a8687cda88
 
-General razor info:
+## General razor info:
 * https://www.learnrazorpages.com/
 
-General blazor info:
+## General blazor info:
 * https://blazor-university.com/overview/
 
-UI stuff
+## UI stuff
 * https://www.w3schools.com/ (General CSS info)
 * https://getbootstrap.com/docs/5.0/getting-started/introduction/ (General bootstrap info)
 * https://mudblazor.com/ (MudBlazor info)
@@ -30,7 +30,7 @@ UI stuff
 * https://boxy-svg.com/ (SVG editor)
 * https://www.iconpacks.net/
 
-ASP.net Info:
+## ASP.net Info:
 * http://www.binaryintellect.net/articles/55355722-96b6-4bbc-a110-999e5e61235e.aspx (Use MVC, Razor Pages, Blazor, API Controllers, And Minimal APIs In A Single ASP.NET Core Application)
 * https://learn.microsoft.com/en-us/dotnet/api/system.data.entity.dbset-1?view=entity-framework-6.2.0 (Hot to use DbSet)
 * Identity:
@@ -45,7 +45,7 @@ ASP.net Info:
     * https://stackoverflow.com/questions/71216149/how-to-setup-automapper-in-asp-net-core-6
     * https://docs.automapper.org/en/stable/Configuration.html#profile-instances (configuring profile scanning)
 
-Tools:
+## Tools:
 * Email (for accounts etc. see secrets.json):
     * https://ethereal.email/ (Ethereal is a fake SMTP service, mostly aimed at [Nodemailer](https://nodemailer.com/) and [EmailEngine](https://emailengine.app/?utm_source=ethereal&utm_campaign=ethereal&utm_medium=text) users (but not limited to). It's a completely free anti-transactional email service where messages never get delivered)
     * GMail
