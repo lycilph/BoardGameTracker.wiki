@@ -48,6 +48,7 @@
 ## Tools:
 * Email (for accounts etc. see secrets.json):
     * https://ethereal.email/ (Ethereal is a fake SMTP service, mostly aimed at [Nodemailer](https://nodemailer.com/) and [EmailEngine](https://emailengine.app/?utm_source=ethereal&utm_campaign=ethereal&utm_medium=text) users (but not limited to). It's a completely free anti-transactional email service where messages never get delivered)
+    * Papercut SMTP - desktop SMTP server + mail client (https://github.com/ChangemakerStudios/Papercut-SMTP)
     * GMail
 * Hosting + Database
     * Azure (app service + cosmos db)
